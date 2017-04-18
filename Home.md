@@ -1,0 +1,2 @@
+今天入职报到第一天。先安装和熟悉了一下需要用到的软件和环境，熟悉了一下kubernetes。学习了一下git以及tmux相关的知识。申请了github账号。
+shell相关的东西还没看到。最后在机器上跑了kubernetes的一个简单的example。
